@@ -2,8 +2,8 @@
 
 A FastAPI application where logged-in users can **B**rowse, **R**ead, **E**dit, **A**dd, and **D**elete their own calculations (addition, subtraction, multiplication, division). Users can also **update their profile** (username, email, name) and **change their password** from a profile page. It includes a browser front-end, a PostgreSQL database, Playwright end-to-end tests, and a GitHub Actions CI/CD pipeline that publishes the Docker image to Docker Hub.
 
-- **GitHub Repository:** `<your-github-repo-url>`
-- **Docker Hub Repository:** https://hub.docker.com/r/shakawathh/finalproject
+- **GitHub Repository:** `https://github.com/ShakawathH/finalProject`
+- **Docker Hub Repository:** https://hub.docker.com/repository/docker/shakawathh/finalproject/general
 
 ---
 
@@ -253,7 +253,7 @@ The CI/CD pipeline does this automatically on every push to `main`. The image is
 - `shakawathh/finalproject:latest`
 - `shakawathh/finalproject:<commit-sha>`
 
-Docker Hub: https://hub.docker.com/r/shakawathh/finalproject
+Docker Hub: https://hub.docker.com/repository/docker/shakawathh/finalproject/general
 
 ---
 
